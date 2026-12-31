@@ -1,0 +1,66 @@
+{
+  "name": "The Guardian Crew",
+  "description": "A premium cybernetic Effectum Systems theme featuring AlphaEffect, Merkel, Warp and ReCore.",
+  "developer": {
+    "name": "Marcus Watson / Effectum Systems"
+  },
+  "icons": {
+    "512": "icon_512.png"
+  },
+  "manifest_version": 3,
+  "mod": {
+    "license": "license.txt",
+    "payload": {
+      "page_styles": [
+        {
+          "css": [
+            "webmodding/github.css"
+          ],
+          "matches": [
+            "https://github.com/*"
+          ]
+        }
+      ],
+      "theme": {
+        "dark": {
+          "gx_accent": {
+            "h": 211,
+            "s": 96,
+            "l": 62
+          },
+          "gx_secondary_base": {
+            "h": 220,
+            "s": 12,
+            "l": 11
+          }
+        },
+        "light": {
+          "gx_accent": {
+            "h": 211,
+            "s": 88,
+            "l": 43
+          },
+          "gx_secondary_base": {
+            "h": 210,
+            "s": 16,
+            "l": 92
+          }
+        }
+      },
+      "wallpaper": {
+        "dark": {
+          "image": "wallpaper/guardian-crew-dark.png",
+          "text_color": "#F2F6FB",
+          "text_shadow": "#090D13"
+        },
+        "light": {
+          "image": "wallpaper/guardian-crew-light.png",
+          "text_color": "#111820",
+          "text_shadow": "#D7E0E8"
+        }
+      }
+    },
+    "schema_version": 1
+  },
+  "version": "1.0.0"
+}

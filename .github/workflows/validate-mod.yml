@@ -1,0 +1,20 @@
+name: Validate GX mod
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Generate artwork
+        run: python3 tools/build_assets.py
+      - name: Build package
+        run: python3 tools/package_mod.py
+      - name: Validate manifest, assets and ZIP
+        run: python3 tools/validate_mod.py

@@ -1,0 +1,19 @@
+:root {
+  color-scheme: dark;
+  --color-canvas-default: #10141b;
+  --color-canvas-subtle: #171d26;
+  --color-border-default: #344152;
+  --color-accent-fg: #62b5ff;
+  --color-btn-primary-bg: #1769aa;
+}
+
+body {
+  background-color: #10141b;
+}
+
+.Header,
+.AppHeader,
+.UnderlineNav,
+.SideNav {
+  border-color: #344152;
+}

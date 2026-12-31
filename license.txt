@@ -1,0 +1,4 @@
+The Guardian Crew mod source, artwork and assets are provided for personal use.
+Copyright (c) 2026 Marcus Watson / Effectum Systems.
+
+No third-party artwork, music, scripts, or network services are included.
